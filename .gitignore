@@ -1,0 +1,5 @@
+# intermediate renders, caches, extracted frames
+audio/work/
+audio/__pycache__/
+frames/
+*.pyc
